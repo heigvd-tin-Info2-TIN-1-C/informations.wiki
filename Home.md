@@ -1,5 +1,3 @@
-# Home
-
 Bienvenue dans le wiki du cours d'Info2.
 
 ## Bugs et informations techniques
